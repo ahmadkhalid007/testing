@@ -1,3 +1,4 @@
 this is my sec ond file 
 i have solve first bug 
+i have solve second bug 
  
